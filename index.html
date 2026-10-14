@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#101928"/><meta name="description" content="Last Z 聯盟對決積分計算器，六日活動即時計算，可離線保留輸入數值。"/>
+  <title>Last Z｜聯盟對決積分計算器</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="layout">
+    <header><div class="brand"><div class="brand-icon">LZ</div><div><h1>LAST Z</h1><p>聯盟對決 · 積分計算器</p></div></div><div class="header-tag">V1 WEB</div></header>
+    <main>
+      <nav class="tabs" aria-label="切換活動日期" id="tabs"></nav>
+      <section class="score"><div class="score-top"><span>預估活動積分</span><span class="live-dot">即時計算</span></div><div class="score-number" id="grand-total">0</div><div class="score-caption" id="activity-title"></div></section>
+      <section class="panel"><div class="section-title"><div><span class="kicker">SETTINGS</span><h3>積分加成設定</h3></div></div><div class="bonus-grid" id="bonus-grid"></div></section>
+      <section class="panel"><div class="section-title"><div><span class="kicker">ITEMS</span><h3>項目與數量</h3></div><button class="btn-small" id="clear-day" type="button">清除此日輸入</button></div><div class="items" id="items"></div></section>
+      <section class="panel" id="special-panel" hidden><div class="section-title"><div><span class="kicker">BONUS CALCULATION</span><h3>秒產訓練</h3></div></div><p class="subdued">士兵積分 + 每批訓練時間向上進位後的加速積分。</p><div class="special-grid" id="special-grid"></div><div class="special-result">秒產小計 <strong id="special-points">0</strong></div></section>
+      <div class="footer-actions"><button type="button" class="btn" id="reset-all">重設全部資料</button><button type="button" class="btn primary" id="export-csv">匯出目前日期 CSV</button></div>
+      <footer>依據「LastZ_聯盟對決積分計算器V1」製作 · 純前端運算 · 不會上傳你的數值</footer>
+    </main>
+  </div>
+  <script src="data.js"></script><script src="calculator.js"></script><script src="script.js"></script>
+</body>
+</html>
